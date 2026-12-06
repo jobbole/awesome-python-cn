@@ -1214,6 +1214,7 @@ Web socket 相关库。
 *   [cuisine](https://github.com/sebastien/cuisine)：为 Fabric 提供一系列高级函数。
 *   [Fabtools](https://github.com/ronnix/fabtools)：一个用来编写超赞的 Fabric 文件的工具。
 *   [gitapi](https://bitbucket.org/haard/gitapi)：Git 的纯 Python API。
+*   [gitlab-public-projects-devops-mcp](https://github.com/theluckystrike/gitlab-public-projects-devops-mcp) - MCP server for querying public GitLab projects, releases, groups, and language stats.
 *   [hgapi](https://bitbucket.org/haard/hgapi)：Mercurial 的纯 Python API。
 *   [honcho](https://github.com/nickstenning/honcho)：[Foreman](https://github.com/ddollar/foreman) 的 Python 克隆版，用来管理基于 [Procfile](https://devcenter.heroku.com/articles/procfile) 的应用。
 *   [pexpect](https://github.com/pexpect/pexpect)：在一个伪终端中控制交互程序，就像 GNU expect 一样。
