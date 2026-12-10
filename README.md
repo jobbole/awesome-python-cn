@@ -452,6 +452,7 @@ Python 实现的数据库。
 *   [sanic](https://github.com/channelcat/sanic/)：基于 Python3.5+ 的异步网络框架。
 *   [starlette](https://www.starlette.io/)： 一款轻量级，高性能的 ASGI 框架。
 *   [Masonite](https://github.com/MasoniteFramework/masonite)：以开发者为中心的现代 Python Web 框架。
+* [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 17M+ structured CSV datasets via REST API and MCP.
 
 ### WebSocket
 
