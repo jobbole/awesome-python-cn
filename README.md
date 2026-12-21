@@ -1395,6 +1395,7 @@ GraphQL 相关库。
 - [abu](https://github.com/bbfamily/abu): 基于python的开源量化交易，量化投资架构
 - [Hikyuu Quant](https://github.com/fasiondog/hikyuu)：基于C++/Python的开源量化交易研究框架，用于策略分析及回测（仅受限于数据，如有数据也可用于期货等）
 - [vnpy](https://github.com/vnpy/vnpy)：基于Python的开源量化交易系统开发框架，整合了多种交易接口，并针对具体策略算法和功能开发提供了简洁易用的API，用于快速构建交易员所需的量化交易应用
+- [QuantDinger](https://github.com/OpenByteInc/QuantDinger)：可自托管的 Python 量化交易平台，支持策略回测、模拟交易和多账户持仓跟踪。
 
 ### 杂项
 
